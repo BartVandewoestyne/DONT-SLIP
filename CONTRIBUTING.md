@@ -28,6 +28,7 @@ If I find your addition usefull and I implement it, you will be added to the CON
 - [Arn Biesbrouck](https://github.com/Haydarann)
 - [Bart Vandewoestyne](https://github.com/BartVandewoestyne)
 - [Viktor Verlinde](https://github.com/bakjefriet)
+- Hannah Keirsbilck
 
 **Bugtesters:**
 - [Jenne Vandewoestyne](https://github.com/JenneVDW)
